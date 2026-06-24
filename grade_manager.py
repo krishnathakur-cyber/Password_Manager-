@@ -156,6 +156,3 @@ def main_app():
 main_app()
 
 conn.close()
-
-
-asdfasdfkasdf
